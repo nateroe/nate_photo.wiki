@@ -2,7 +2,8 @@
 The goal is to create a photography website to showcase a single photographer's work.
 
 ## Goals
-* Display individual photos, with a pre-defined selection of EXIF-extracted data. 
+* Display individual photos, with a pre-defined selection of EXIF-extracted data.
+* Using a photo's location information, link to or embed Google Maps to show the location.
 * Display a single photo full-screen without decoration.
 * The front page displays a collection the photographer's most recent favorite photos (by EXIF rating).
 * Display collections of photos, essentially the results of a search. "Photographer's most recent favorites" is a collection. Other top-level collections are: expeditions, taxonomy, location, and tags.
@@ -19,6 +20,7 @@ The goal is to create a photography website to showcase a single photographer's 
 * Visitor accounts can be flagged "friends and family" by the photographer.
 * Individual photos and entire expeditions may be flagged "friends and family" which restricts visibility to logged-in visitors so flagged.
 * Display a download link with each photo, exposing different resolution to regular visitors than to those flagged "friends and family"
+* When viewing individual photos, "friends and family" get higher-res views and zoom feature in the full-screen view to show 1:1 high res.
 * The photographer can send announcements to all registered, opt-in users, optionally restricted to those flagged "friends and family".
 * The photographer can easily upload photos in bulk.
 * As much as possible, try to derive all admin info from the EXIF so that the photos themselves are the source of the site's structure. Ideally there is nothing for the photographer to edit -- instead, edit in Lightroom and re-upload.
