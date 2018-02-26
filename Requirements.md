@@ -15,7 +15,8 @@ The goal is to create a photography website to showcase a single photographer's 
 * Display a tree of life. Every taxon of any rank links to a collection of photos based on the taxonomy data.
 * On the server, many sizes of each image are stored so that the client can request the size closest-to-appropriate for on-screen display.
 * Visitors can favorite photos, anonymously without an account. Use a long-lasting cookie or otherwise make an simple attempt to prevent anonymous double-favorites. 
-* Visitors cannot comment.
+* The same cookie is used to count "unique" visits.
+* Visitors cannot comment. There is no comment system.
 * Visitors may optionally create an account, in which case any previous anonymous favorites are rolled into the account.
 * Account creation requires email verification. Handle "this is not my email address" use case, no login without verification. Email use statement is photographer-configurable (is it only used for password recovery or is it also used for announcements.)
 * Visitor accounts can be flagged "friends and family" by the photographer.
