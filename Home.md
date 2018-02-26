@@ -1,1 +1,1 @@
-Welcome to the nate_photo wiki!
+A web app that implements a photography website to showcase a single photographer's work.
