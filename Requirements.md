@@ -1,4 +1,4 @@
-# Mission
+# Overview
 The goal is to create a photography website to showcase a single photographer's work.
 
 ## Goals
@@ -8,6 +8,7 @@ The goal is to create a photography website to showcase a single photographer's 
 * The front page displays a collection the photographer's most recent favorite photos (by EXIF rating).
 * Display collections of photos, essentially the results of a search. "Photographer's most recent favorites" is a collection. Other top-level collections are: expeditions, taxonomy, location, and tags.
 * A collection scrolls endlessly and only loads a few images at a time.
+* A collection may or may not display the photos' descriptions as captions (expeditions would use this).
 * Display a collection of photos full-screen without decoration as a slideshow.
 * Display a list of expeditions ordered by date or by location. Each expedition automatically highlights its highest-rated photos, but the photographer may freely choose which photos to highlight.
 * A photo may depict zero, one, or more species (taxonomy data).
@@ -24,11 +25,32 @@ The goal is to create a photography website to showcase a single photographer's 
 * The photographer can send announcements to all registered, opt-in users, optionally restricted to those flagged "friends and family".
 * The photographer can easily upload photos in bulk.
 * As much as possible, try to derive all admin info from the EXIF so that the photos themselves are the source of the site's structure. Ideally there is nothing for the photographer to edit -- instead, edit in Lightroom and re-upload.
-* When photos are imported, info from the EXIF is used to find the TSN of any depicted taxa, and taxonomy data is retrieved from ITIS.gov.
 * The photographer can easily replace photos by re-uploading. Many photos may be replaced at once. Replacing a photo replaces the image resources at all sizes and also updates all EXIF info. (For purpose of replacement, a photo is the same as an existing photo if it has the same original filename and the date/time taken is the same. 
 
+## Iteration Planning
 
-1. asdf
-1. asdf
-1. fds
+# Iteration 1
+
+* Display a single photo with EXIF info.
+
+# Iteration 2
+
+* Display a collection of a single expedition, each thumbnail linking to the individual photo with EXIF info.
+
+# Iteration 3
+
+* Display a list of expeditions (ie, collections).
+
+# Iteration 4
+
+* Define the "photographer's favorites" collection based on EXIF rating.
+* Structure app with photographer's favorites on the front page, with a link to expeditions.
+
+# Iteration 5
+
+* Visitors can favorite photos.
+* Add visitor favorites collection.
+
+# ...
+
 
