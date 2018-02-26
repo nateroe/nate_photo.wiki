@@ -20,3 +20,7 @@ The goal is to create a photography website to showcase a single photographer's 
 * Individual photos and entire expeditions may be flagged "friends and family" which restricts visibility to logged-in visitors so flagged.
 * Display a download link with each photo, exposing different resolution to regular visitors than to those flagged "friends and family"
 * The photographer can send announcements to all registered, opt-in users, optionally restricted to those flagged "friends and family".
+* The photographer can easily upload photos in bulk.
+* As much as possible, try to derive all admin info from the EXIF so that the photos themselves are the source of the site's structure. Ideally there is nothing for the photographer to edit -- instead, edit in Lightroom and re-upload.
+* The photographer can easily replace photos by re-uploading. Many photos may be replaced at once. Replacing a photo replaces the image resources at all sizes and also updates all EXIF info. (For purpose of replacement, a photo is the same as an existing photo if it has the same original filename and the date/time taken is the same. 
+
