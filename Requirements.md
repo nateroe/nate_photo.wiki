@@ -27,3 +27,8 @@ The goal is to create a photography website to showcase a single photographer's 
 * When photos are imported, info from the EXIF is used to find the TSN of any depicted taxa, and taxonomy data is retrieved from ITIS.gov.
 * The photographer can easily replace photos by re-uploading. Many photos may be replaced at once. Replacing a photo replaces the image resources at all sizes and also updates all EXIF info. (For purpose of replacement, a photo is the same as an existing photo if it has the same original filename and the date/time taken is the same. 
 
+
+1. asdf
+1. asdf
+1. fds
+
