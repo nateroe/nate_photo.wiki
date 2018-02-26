@@ -1,0 +1,22 @@
+# Mission
+The goal is to create a photography website to showcase a single photographer's work.
+
+## Goals
+* Display individual photos, with a pre-defined selection of EXIF-extracted data. 
+* Display a single photo full-screen without decoration.
+* The front page displays a collection the photographer's most recent favorite photos (by EXIF rating).
+* Display collections of photos, essentially the results of a search. "Photographer's most recent favorites" is a collection. Other top-level collections are: expeditions, taxonomy, location, and tags.
+* A collection scrolls endlessly and only loads a few images at a time.
+* Display a collection of photos full-screen without decoration as a slideshow.
+* Display a list of expeditions ordered by date or by location. Each expedition automatically highlights its highest-rated photos, but the photographer may freely choose which photos to highlight.
+* A photo may depict zero, one, or more species (taxonomy data).
+* Display a tree of life. Every taxon of any rank links to a collection of photos based on the taxonomy data.
+* On the server, many sizes of each image are stored so that the client can request the size closest-to-appropriate for on-screen display.
+* Visitors can favorite photos, anonymously without an account. Use a long-lasting cookie or otherwise make an simple attempt to prevent anonymous double-favorites. 
+* Visitors cannot comment.
+* Visitors may optionally create an account, in which case any previous anonymous favorites are rolled into the account.
+* Account creation requires email verification. Handle "this is not my email address" use case, no login without verification. Email use statement is photographer-configurable (is it only used for password recovery or is it also used for announcements.)
+* Visitor accounts can be flagged "friends and family" by the photographer.
+* Individual photos and entire expeditions may be flagged "friends and family" which restricts visibility to logged-in visitors so flagged.
+* Display a download link with each photo, exposing different resolution to regular visitors than to those flagged "friends and family"
+* The photographer can send announcements to all registered, opt-in users, optionally restricted to those flagged "friends and family".
