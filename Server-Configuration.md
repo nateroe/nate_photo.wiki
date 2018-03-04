@@ -3,3 +3,35 @@ The server runs on Java 8 (Java EE 7). The app server is Wildfly 11. The data st
 The Java web app is a JAX-RS service using RESTEasy. It finds its data store through JNDI and uses Hibernate as a JPA provider to access the database.
 
 The build process is Maven. Jenkins handles continuous integration.
+
+# Development Environment
+
+On a local Ubuntu server, I have installed:
+* Oracle JDK 1.8.0_161
+* Jenkins (latest)
+* PostgreSQL (10.x, latest)
+* Maven 3.5.2
+* Wildfly 11.0.0
+* NodeJS 8.9.4
+* NPM 5.6.0
+* @angular/cli 1.7.2
+
+### System
+The users `jenkins`, `wildfly`, and my local user belong to the group `deployers`, and this is their primary (write) group.
+
+### Postgres
+There is a database `natephotodb` with schema `public`.
+There is a database user named `javauser` who has been GRANTed ALL on public. (In dev, Hibernate builds our tables.)
+
+### Wildfly
+Wildfly configuration is in BackEnd/WebApp/conf/dev_standalone.xml
+(TBD: Postgres module)
+
+## Integration and Deployment
+These applications are 
+
+### Jenkins
+...configure lots of stuff...
+
+### NodeJS, NPM, Angular
+https://www.npmjs.com/package/@angular/cli/tutorial
