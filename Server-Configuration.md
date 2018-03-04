@@ -16,22 +16,25 @@ On a local Ubuntu server, I have installed:
 * NPM 5.6.0
 * @angular/cli 1.7.2
 
+### Java
+Make sure that `java -version` responds with the correct version.
+
 ### System
 The users `jenkins`, `wildfly`, and my local user belong to the group `deployers`, and this is their primary (write) group.
 
 ### Postgres
 There is a database `natephotodb` with schema `public`.
-There is a database user named `javauser` who has been GRANTed ALL on public. (In dev, Hibernate builds our tables.)
+There is a database user named `javauser` who has been GRANTed ALL on public. (Hibernate builds our tables when the app starts.)
 
 ### Wildfly
 Wildfly configuration is in BackEnd/WebApp/conf/dev_standalone.xml
 (TBD: Postgres module)
 
 ## Integration and Deployment
-These applications are 
+These applications are required to build and deploy the app during development.
 
 ### Jenkins
-...configure lots of stuff...
+(TBD: ...configure lots of stuff...)
 
 ### NodeJS, NPM, Angular
 https://www.npmjs.com/package/@angular/cli/tutorial
