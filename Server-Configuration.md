@@ -15,6 +15,7 @@ On a local Ubuntu server, I have installed:
 * NodeJS 8.9.4
 * NPM 5.6.0
 * @angular/cli 1.7.2
+* EXIFTool 10.10
 
 ### Java
 Make sure that `java -version` responds with the correct version.
@@ -38,3 +39,6 @@ These applications are required to build and deploy the app during development.
 
 ### NodeJS, NPM, Angular
 https://www.npmjs.com/package/@angular/cli/tutorial
+
+### EXIFTool 
+`sudo apt-get install libimage-exiftool-perl`
