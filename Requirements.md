@@ -30,11 +30,11 @@ The goal is to create a photography website to showcase a single photographer's 
 
 ## Iteration Planning
 
-# Iteration 1
+# ~~Iteration 1~~
 
 * Display a single photo with EXIF info.
 
-# Iteration 2
+# ~~Iteration 2~~
 
 * Import by polling a local directory for new image files.
 * Display a collection of photos, each thumbnail linking to the individual photo with EXIF info.
