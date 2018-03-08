@@ -41,14 +41,20 @@ The goal is to create a photography website to showcase a single photographer's 
 
 # Iteration 3
 
-* Display a list of expeditions (ie, collections).
+* Display a list of expeditions (ie, collections), using a subset of thumbnails with highest rating
 
 # Iteration 4
 
 * Define the "photographer's favorites" collection based on EXIF rating.
-* Structure app with photographer's favorites on the front page, with a link to expeditions.
+* Structure app with photographer's favorites on the front page
+* Nav header links to home and to list of all Expeditions page
 
 # Iteration 5
+
+* Lightbox/zoom on photo details page, navigation from details back to gallery.
+* Try details as a popup on gallery, with zoom as a popup on details. Decide whether details is modal or a separate page.
+
+# Iteration 6
 
 * Visitors can favorite photos.
 * Add visitor favorites collection.
