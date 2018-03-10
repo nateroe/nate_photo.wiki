@@ -1,13 +1,13 @@
-# ~~Iteration 1~~
+# ~~Iteration 1~~ (complete)
 
 * Display a single photo with EXIF info.
 
-# ~~Iteration 2~~
+# ~~Iteration 2~~ (complete)
 
 * Import by polling a local directory for new image files.
 * Display a collection of photos, each thumbnail linking to the individual photo with EXIF info.
 
-# ~~Iteration 3~~
+# ~~Iteration 3~~ (complete)
 
 * Display a list of expeditions (ie, collections), using a subset of thumbnails with highest rating
 
