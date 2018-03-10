@@ -19,8 +19,9 @@
 
 # Iteration 5
 
-* Lightbox/zoom on photo details page, navigation from details back to gallery.
+* Lightbox/zoom on photo details page, navigation from photo details back to gallery (whatever gallery).
 * Next/Previous buttons on photo details page to navigate through photos in collection (whatever collection)
+* Navigation from expedition details back to expedition gallery.
 * Try details as a popup on gallery, with zoom as a popup on details. Decide whether details is modal or a separate page.
 
 # Iteration 6
