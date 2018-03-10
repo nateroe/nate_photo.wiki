@@ -28,37 +28,4 @@ The goal is to create a photography website to showcase a single photographer's 
 * As much as possible, try to derive all admin info from the EXIF so that the photos themselves are the source of the site's structure. Ideally there is nothing for the photographer to edit -- instead, edit in Lightroom and re-upload.
 * The photographer can easily replace photos by re-uploading. Many photos may be replaced at once. Replacing a photo replaces the image resources at all sizes and also updates all EXIF info. (For purpose of replacement, a photo is the same as an existing photo if it has the same original filename and the date/time taken is the same. 
 
-## Iteration Planning
-
-# ~~Iteration 1~~
-
-* Display a single photo with EXIF info.
-
-# ~~Iteration 2~~
-
-* Import by polling a local directory for new image files.
-* Display a collection of photos, each thumbnail linking to the individual photo with EXIF info.
-
-# Iteration 3
-
-* Display a list of expeditions (ie, collections), using a subset of thumbnails with highest rating
-
-# Iteration 4
-
-* Define the "photographer's favorites" collection based on EXIF rating.
-* Structure app with photographer's favorites on the front page
-* Nav header links to home and to list of all Expeditions page
-
-# Iteration 5
-
-* Lightbox/zoom on photo details page, navigation from details back to gallery.
-* Try details as a popup on gallery, with zoom as a popup on details. Decide whether details is modal or a separate page.
-
-# Iteration 6
-
-* Visitors can favorite photos.
-* Add visitor favorites collection.
-
-# ...
-
 
