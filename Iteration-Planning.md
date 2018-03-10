@@ -5,16 +5,16 @@
 # ~~Iteration 2~~ (complete)
 
 * Import by polling a local directory for new image files.
-* Display a collection of photos, each thumbnail linking to the individual photo with EXIF info.
+* Display a gallery of photos, each thumbnail linking to the individual photo with EXIF info.
 
 # ~~Iteration 3~~ (complete)
 
-* Display a list of expeditions (ie, collections), using a subset of thumbnails with highest rating
+* Display a list of expeditions (ie, galleries), using a subset of thumbnails with highest rating
 
 # Iteration 4
 
-* Define the "photographer's favorites" collection based on EXIF rating.
-* Structure app with photographer's favorites on the front page
+* Define the "best of" gallery based on EXIF rating.
+* Structure app with "best of" on the front page
 * Nav header links to home and to list of all Expeditions page
 
 # Iteration 5
