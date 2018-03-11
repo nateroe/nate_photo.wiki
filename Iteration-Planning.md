@@ -38,5 +38,7 @@
 
 # Launch nateroe.com
 
+* Launch this webapp on my domain.
+
 # ...
 
