@@ -38,6 +38,9 @@ Wildfly configuration is in BackEnd/WebApp/conf/dev_standalone.xml
 ## Integration and Deployment
 These applications are required to build and deploy the app during development.
 
+### Maven
+Add to path
+
 ### Jenkins
 (TBD: ...configure lots of stuff...)
 
