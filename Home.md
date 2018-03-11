@@ -11,23 +11,23 @@ On the server while Java EE is running, a daemon thread periodically inspects a 
 Importing JPEG files consists of reading the relevant EXIF tags, producing several smaller scaled versions of the original, adding data to the database and moving the image files into `/var/photo/www`.
 
 EXIF tags are read by delegating to exiftool on the command line and parsing the results. These EXIF tags are imported:
-> -Title 
-> -Description 
-> -Rating 
-> -DateTimeOriginal 
-> -Model 
-> -LensModel 
-> -FocalLength 
-> -ApproximateFocusDistance 
-> -FNumber 
-> -ExposureTime 
-> -ISO 
-> -Flash  
-> -GPSLatitude 
-> -GPSLongitude 
-> -GPSAltitude 
-> -Rights 
-> -UsageTerms
+>` -Title `
+>` -Description `
+>` -Rating `
+>` -DateTimeOriginal `
+>` -Model `
+>` -LensModel `
+>` -FocalLength `
+>` -ApproximateFocusDistance `
+>` -FNumber `
+>` -ExposureTime `
+>` -ISO `
+>` -Flash  `
+>` -GPSLatitude `
+>` -GPSLongitude `
+>` -GPSAltitude `
+>` -Rights `
+>` -UsageTerms`
 
 Optionally, one can import an *expedition*. An expedition is any directory containing JPEG files found in the hand-off directory. The directory may optionally include a file named `expedition.json`. `Expedition` is a simple class, and this JSON file most usefully contains the name and description of the expedition:
 
