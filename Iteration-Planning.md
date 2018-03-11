@@ -19,6 +19,7 @@
 
 # Iteration 5
 
+* Obfuscate filenames on import
 * Lightbox/zoom on photo details page, navigation from photo details back to gallery (whatever gallery).
 * Next/Previous buttons on photo details page to navigate through photos in collection (whatever collection)
 * Navigation from expedition details back to expedition gallery.
