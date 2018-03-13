@@ -11,7 +11,7 @@
 
 * Display a list of expeditions (ie, galleries), using a subset of thumbnails with highest rating
 
-# Iteration 4
+# ~~Iteration 4~~ (complete)
 
 * Define the "best of" gallery based on EXIF rating.
 * Structure app with "best of" on the front page
