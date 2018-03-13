@@ -32,7 +32,7 @@ EXIF tags are read by delegating to exiftool on the command line and parsing the
 Optionally, one can import an *expedition*. An expedition is any directory containing JPEG files found in the hand-off directory. The directory may optionally include a file named `expedition.json`. `Expedition` is a simple class, and this JSON file most usefully contains the name and description of the expedition:
 
 `{
-    "name": "Olympic National Park",
+    "title": "Olympic National Park",
     "description": "This trip was a few days at Second and Third Beach, south of La Push, Washington."
 }`
 
