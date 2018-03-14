@@ -40,5 +40,13 @@
 * Visitors can favorite photos.
 * Add visitor favorites collection.
 
+# Iteration 8
+
+* Taxonomy
+
+# Iteration 9
+
+* Maps
+
 # ...
 
