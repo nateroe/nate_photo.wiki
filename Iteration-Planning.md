@@ -26,11 +26,6 @@
 
 # Iteration 6
 
-* Visitors can favorite photos.
-* Add visitor favorites collection.
-
-# Iteration 7
-
 * Photo storage optionally via S3
 * EC2 instance with Jenkins and Wildfly. Jenkins auto-deploys from master. Verify configuration, documentation.
 * Database in Aurora, verify configuration and commit.
@@ -39,6 +34,11 @@
 # Launch nateroe.com
 
 * Launch this webapp on my domain.
+
+# Iteration 7
+
+* Visitors can favorite photos.
+* Add visitor favorites collection.
 
 # ...
 
