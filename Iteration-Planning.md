@@ -30,6 +30,7 @@
 * EC2 instance with Jenkins and Wildfly. Jenkins auto-deploys from master. Verify configuration, documentation.
 * Database in Aurora, verify configuration and commit.
 * Any kind of testing at all.
+* Deal with "retina" issues for photos and icons, pack icons into a single image, pre-load icons.
 
 # Launch nateroe.com
 
