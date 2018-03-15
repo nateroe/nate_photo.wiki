@@ -36,7 +36,7 @@ Each iteration is a complete and working application. Each iteration adds a smal
 
 # Launch nateroe.com
 
-* Launch this webapp on my domain.
+* Launch this webapp on my domain using AWS EC2, Aurora, and S3.
 
 # Iteration 7
 
