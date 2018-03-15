@@ -1,3 +1,5 @@
+Each iteration is a complete and working application. Each iteration adds a small feature set that can be delivered in a relatively short period of time. The features are derived from the [Requirements](Requirements).
+
 # ~~Iteration 1~~ (complete)
 
 * Display a single photo with EXIF info.
