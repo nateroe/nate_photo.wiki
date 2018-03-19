@@ -19,7 +19,7 @@ Each iteration is a complete and working application. Each iteration adds a smal
 * Structure app with "best of" on the front page
 * Nav header links to home and to list of all Expeditions page
 
-# Iteration 5
+# ~~Iteration 5~~ (complete)
 
 * Obfuscate filenames on import
 * Lightbox/zoom on photo details page, navigation from photo details back to gallery (whatever gallery).
