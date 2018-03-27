@@ -40,14 +40,18 @@ Each iteration is a complete and working application. Each iteration adds a smal
 
 # Iteration 7
 
-* Visitors can favorite photos.
-* Add visitor favorites collection.
+* Animated Transitions
 
 # Iteration 8
 
-* Taxonomy
+* Visitors can favorite photos.
+* Add visitor favorites collection.
 
 # Iteration 9
+
+* Taxonomy
+
+# Iteration 10
 
 * Maps
 
