@@ -4,7 +4,7 @@ The Java web app is a JAX-RS service using RESTEasy. It finds its data store thr
 
 The build process is Maven. Jenkins handles continuous integration.
 
-# Development Environment
+# Development Server
 
 On a local Ubuntu server, I have installed:
 * Oracle JDK 1.8.0_161
