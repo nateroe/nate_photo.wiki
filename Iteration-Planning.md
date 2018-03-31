@@ -26,7 +26,7 @@ Each iteration is a complete and working application. Each iteration adds a smal
 * Next/Previous buttons on photo details page to navigate through photos in collection (whatever collection)
 * Try details as a popup on gallery, with zoom as a popup on details. Decide whether details is modal or a separate page.
 
-# Iteration 6
+# ~~Iteration 6~~ (complete)
 
 * Photo storage optionally via S3
 * EC2 instance with Jenkins and Wildfly. Jenkins auto-deploys from master. Verify configuration, documentation.
@@ -34,7 +34,7 @@ Each iteration is a complete and working application. Each iteration adds a smal
 * Any kind of automated testing at all.
 * Deal with "retina" issues for photos and icons, pack icons into a single image, pre-load icons.
 
-# Launch nateroe.com
+# ~~Launch nateroe.com~~ (complete)
 
 * Launch this webapp on my domain using AWS EC2, Aurora, and S3.
 
