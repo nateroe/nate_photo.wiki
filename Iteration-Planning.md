@@ -40,20 +40,22 @@ Each iteration is a complete and working application. Each iteration adds a smal
 
 # Iteration 7
 
-* Animated Transitions
-
-# Iteration 8
-
 * Visitors can favorite photos.
 * Add visitor favorites collection.
 
+# Iteration 8
+
+* User login with favorites roll-over
+
 # Iteration 9
 
-* Taxonomy
+* User roles, admin role
 
 # Iteration 10
 
+* Taxonomy
 * Maps
+* Animated Transitions
 
 # ...
 
