@@ -51,11 +51,13 @@ Each iteration is a complete and working application. Each iteration adds a smal
 
 * User roles, admin role
 
-# Iteration 10
+# ...
 
+# Iteration ???
+
+* Third-party Auth (Google, Facebook, etc)
 * Taxonomy
 * Maps
 * Animated Transitions
 
-# ...
 
